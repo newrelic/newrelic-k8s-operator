@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+## v0.10.2 - 2026-12-07
+
+### ⛓️ Dependencies
+- Updated source
+- Updated go 0.x dependencies
+- Updated alpine to v3.25
+
 ## v0.10.1 - 2026-11-16
 
 ### ⛓️ Dependencies
