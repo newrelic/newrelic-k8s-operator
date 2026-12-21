@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## Unreleased
 
+## v0.10.4 - 2026-12-21
+
+### ⛓️ Dependencies
+- Updated github.com/onsi/ginkgo/v2 to v2.37.0 - [Changelog 🔗](https://github.com/onsi/ginkgo/releases/tag/v2.37.0)
+
 ## v0.10.3 - 2026-12-14
 
 ### ⛓️ Dependencies
