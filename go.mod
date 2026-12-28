@@ -3,8 +3,8 @@ module github.com/newrelic/newrelic-k8s-operator
 go 1.27.4
 
 require (
-	github.com/onsi/ginkgo/v2 v2.40.1
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/ginkgo/v2 v2.41.0
+	github.com/onsi/gomega v1.47.6
 	github.com/operator-framework/helm-operator-plugins v0.9.1
 	helm.sh/helm/v3 v3.22.2
 	k8s.io/apimachinery v0.37.4
@@ -66,7 +66,7 @@ require (
 	github.com/google/cel-go v0.29.2 // indirect
 	github.com/google/gnostic-models v0.7.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
+	github.com/google/pprof v0.0.0-20261226191747-6a9d7e0fa8d5 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gosuri/uitable v0.0.4 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0 // indirect
